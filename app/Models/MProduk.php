@@ -1,11 +1,12 @@
-<?php 
-namespace App\Models;  
+<?php
 
-use CodeIgniter\Model;  
+namespace App\Models;
 
-class MProduk extends Model  
-{  
-    protected $table = 'produk';  
-    protected $primaryKey = 'id';  
-    protected $allowedFields = ['kode_produk', 'nama_produk', 'harga'];  
-}  
+use CodeIgniter\Model;
+
+class MProduk extends Model
+{
+    protected $table = 'produk';
+    protected $primaryKey = 'id';
+    protected $allowedFields = ['kode_buku','nama_buku','penulis','penerbit','tahun_terbit','deskripsi'];
+}
